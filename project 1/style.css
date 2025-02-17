@@ -1,11 +1,16 @@
-*{
-    padding: 0%;
-    margin: 0%;
-}
-.bck{
-    background-image: url("https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/TOURISM-PROJECT/sea-ocean");
-    height:100vh;
+
+.bgimage{
+    background-image: url("https://ik.imagekit.io/acmyytiw9/tourism%20project%20revamp/sea-ocean?updatedAt=1737788232045");
+    height: 100vh;
     background-repeat: no-repeat;
-    width: 350px;
     background-size: cover;
+    width: 300px;
+}
+.bgimg2{
+   background-image: url("https://ik.imagekit.io/acmyytiw9/tourism%20project%20revamp/taj-mahal?updatedAt=1737788233349");
+   height: 100vh;
+   background-repeat: no-repeat;
+   width: 300px;
+   background-size: cover;
+   background-position: center;
 }
